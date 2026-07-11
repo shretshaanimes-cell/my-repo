@@ -1,0 +1,13 @@
+.git
+.gitignore
+.github
+.vscode
+.idea
+README.md
+DATABASE_SETUP.md
+DOCKER_SETUP.md
+*.log
+__pycache__
+*.pyc
+.DS_Store
+*.dump
